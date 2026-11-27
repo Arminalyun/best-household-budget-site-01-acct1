@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestLedger — Household Budget for the Alvarez Family</title>
+<meta name="description" content="NestLedger is a zero-based household budget: every dollar gets a job. Envelopes, real transactions, savings goals and a 50/30/20 check for the Alvarez family, November 2026.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">NestLedger</a>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/budget" data-nav="budget">Budget</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/report" data-nav="report">Report</a>
+  </nav>
+  <span class="month-badge">November 2026</span>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="site-footer">
+  <p>NestLedger — a zero-based budget: every dollar gets a job. Demo data for the Alvarez household, November 2026. Your changes are saved in this browser only.</p>
+  <p><button id="reset-demo" type="button">Reset demo data</button></p>
+</footer>
+</body>
+</html>
